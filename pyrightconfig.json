@@ -1,0 +1,14 @@
+{
+  "include": [
+    "data-generator",
+    "ml-pipeline",
+    "api"
+  ],
+  "extraPaths": [
+    "ml-pipeline/src"
+  ],
+  "reportMissingImports": false,
+  "reportMissingModuleSource": false,
+  "pythonVersion": "3.11",
+  "typeCheckingMode": "off"
+}
